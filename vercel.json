@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/images/:path*", "destination": "/:path*" },
+    { "source": "/videos/:path*", "destination": "/:path*" }
+  ]
+}
