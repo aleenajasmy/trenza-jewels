@@ -1,0 +1,41 @@
+/* Product detail page. Uses the same colours and fonts as style.css */
+.pd{margin-top:32px}
+.crumbs{display:flex;gap:10px;font:14px Inter,sans-serif;color:#cbbba9;margin-bottom:28px}.crumbs a:hover{color:var(--br);text-decoration:underline}
+.pd-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,88px);align-items:start}
+.gal-main{aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 6px 10px #0004}
+.gal-main img{width:100%;height:100%;object-fit:contain;padding:6%}.gal-main img.cover{object-fit:cover;padding:0}
+.info{font-family:Inter,sans-serif;font-size:16px;line-height:1.6;color:#e8dccb}
+.info h1{font:400 clamp(30px,3vw,46px)/1.15 'Playfair Display',serif;letter-spacing:.03em;text-transform:uppercase;color:#f7eedf}
+.price{display:inline-block;margin:18px 0 22px;font:500 24px Inter,sans-serif;color:var(--br);border-bottom:1px solid #c59d5f;padding-bottom:4px;letter-spacing:.05em}
+.info p{max-width:62ch}
+.specs{display:flex;gap:36px;margin:18px 0 26px;font-size:15px}.specs b{font-weight:600}
+.opt{margin-bottom:22px}.opt>span{display:block;font-size:15px;margin-bottom:10px}.opt>span b{font-weight:600}
+.swatch{display:flex;align-items:center;gap:12px;font-size:15px}.swatch i{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#e9cd8a,#b98a3e);outline:2px solid var(--br);outline-offset:3px}
+.sizes{display:flex;flex-wrap:wrap;gap:10px}
+.sizes input{position:absolute;opacity:0;width:1px;height:1px}
+.sizes label{display:block;min-width:48px;text-align:center;padding:9px 0;border:1px solid #bbb;border-radius:999px;cursor:pointer;font-size:15px}
+.sizes input:checked+label{background:var(--br);border-color:var(--br);color:var(--cr)}
+.sizes input:focus-visible+label{outline:2px solid var(--br);outline-offset:3px}
+.err{color:var(--br);font-size:14px;margin-top:8px;min-height:1.4em}
+.qty{display:inline-flex;align-items:center;border:1px solid #999;border-radius:6px;margin-bottom:22px}
+.qty button{width:40px;height:40px;font-size:20px;line-height:1}.qty output{min-width:36px;text-align:center;font-size:16px}
+.buy{display:flex;gap:16px;flex-wrap:wrap}
+.buy button{flex:1 1 200px;height:52px;border-radius:999px;font:600 15px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.add{background:var(--br);color:var(--cr)}.add:hover{background:#fff}
+.wl{border:1px solid var(--br);color:var(--br)}.wl[aria-pressed=true]{background:var(--cr)}
+.buy button:focus-visible,.qty button:focus-visible,.msg{min-height:1.6em;margin-top:12px;font-size:15px;color:var(--br)}
+.acc{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin-top:28px;align-items:start}
+.acc details{border-top:1px solid #555}.acc details:nth-last-child(-n+2){border-bottom:1px solid #555}
+.acc summary{list-style:none;display:flex;justify-content:space-between;padding:14px 4px;font-size:15px;cursor:pointer}
+.acc summary::-webkit-details-marker{display:none}.acc summary::after{content:"+";font-size:20px;line-height:1}.acc details[open] summary::after{content:"−"}
+.acc details p{padding:0 4px 16px;font-size:14px;color:#d8c9b8}
+.rel{margin-top:110px}.rel .head{align-items:baseline}.rel .all{font:600 15px Inter,sans-serif;color:var(--br);border-bottom:1px solid}
+.rel .pic{display:block}.rel article h3 a:hover{text-decoration:underline}
+.rel .grid{margin-bottom:0;grid-template-columns:repeat(3,minmax(0,1fr))}footer{margin-top:110px}
+@media(max-width:800px){.rel .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pd{margin-top:20px}.pd-grid{grid-template-columns:1fr;gap:28px}.acc{grid-template-columns:1fr}.acc details:nth-last-child(2){border-bottom:0}.rel{margin-top:64px}footer{margin-top:64px}.rel .head{font-size:14px}}
+.thumbs{display:flex;gap:14px;margin-top:18px}
+.thumbs button{width:88px;aspect-ratio:1;border-radius:14px;overflow:hidden;background:#fff;border:1px solid #e4d9c4;padding:0}
+.thumbs button[aria-current=true]{border:2px solid var(--br)}
+.thumbs button:focus-visible{outline:2px solid var(--br);outline-offset:3px}
+.thumbs img{width:100%;height:100%;object-fit:contain;padding:8%}.thumbs img.cover{object-fit:cover;padding:0}
+@media(max-width:800px){.thumbs button{width:72px}}
